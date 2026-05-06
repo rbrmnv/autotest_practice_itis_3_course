@@ -12,6 +12,7 @@ public class LoginHelper extends HelperBase {
     }
 
     public void login(AccountData user) {
+        driver.get("https://demowebshop.tricentis.com/login");
         driver.findElement(By.id("Email")).clear();
         driver.findElement(By.id("Email")).sendKeys(user.getUsername());
 

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfOrderAdressData>
+  <OrderAdressData>
+    <City>Самара</City>
+    <Address>ул. Мира, д.91</Address>
+    <PhoneNumber>89121555414</PhoneNumber>
+    <ZipPostalCode>514879</ZipPostalCode>
+  </OrderAdressData>
+  <OrderAdressData>
+    <City>Казань</City>
+    <Address>ул. Мира, д.57</Address>
+    <PhoneNumber>89120150673</PhoneNumber>
+    <ZipPostalCode>357486</ZipPostalCode>
+  </OrderAdressData>
+  <OrderAdressData>
+    <City>Москва</City>
+    <Address>ул. Советская, д.38</Address>
+    <PhoneNumber>89120884101</PhoneNumber>
+    <ZipPostalCode>512938</ZipPostalCode>
+  </OrderAdressData>
+</ArrayOfOrderAdressData>
