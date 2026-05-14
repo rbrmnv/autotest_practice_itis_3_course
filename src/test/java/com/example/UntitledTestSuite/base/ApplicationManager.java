@@ -17,7 +17,7 @@ public class ApplicationManager {
 
     private ApplicationManager() {
         driver = new ChromeDriver();
-        baseUrl = "https://demowebshop.tricentis.com/";
+        baseUrl = Settings.BASE_URL;
 
         navigation = new NavigationHelper(this, baseUrl);
         auth = new LoginHelper(this);

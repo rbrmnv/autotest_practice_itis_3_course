@@ -9,5 +9,6 @@ public class TestBase {
   @Before
   public void setUp() {
     app = ApplicationManager.getInstance();
+    app.getNavigation().openHomePage();
   }
 }

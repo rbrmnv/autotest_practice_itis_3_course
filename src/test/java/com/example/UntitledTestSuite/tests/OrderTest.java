@@ -1,7 +1,6 @@
 package com.example.UntitledTestSuite.tests;
 
-import com.example.UntitledTestSuite.base.TestBase;
-import com.example.UntitledTestSuite.model.AccountData;
+import com.example.UntitledTestSuite.base.AuthBase;
 import com.example.UntitledTestSuite.model.OrderAdressData;
 import com.example.UntitledTestSuite.model.OrderAdressDataList;
 import org.junit.Test;
@@ -13,7 +12,7 @@ import java.util.List;
 import static org.junit.Assert.assertTrue;
 
 @RunWith(Parameterized.class)
-public class OrderTest extends TestBase {
+public class OrderTest extends AuthBase {
 
     private final OrderAdressData address;
 
@@ -28,8 +27,6 @@ public class OrderTest extends TestBase {
 
     @Test
     public void testOrderCase() {
-        AccountData user = new AccountData("robertromanov2018@mail.ru", "Qweasdzxc123$");
-        app.getAuth().login(user);
         app.getOrder().addItemToCart();
         app.getOrder().startCheckout();
         app.getOrder().fillAddress(address);
